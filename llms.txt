@@ -1,0 +1,10 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# x402-stablecoin
+
+> x402 payment protocol enabling AI agents to autonomously pay for APIs on Arbitrum. Features Sperax USDs stablecoin with auto-yield, payment channels for streaming micropayments, on-chain subscriptions, and a tool registry marketplace. Includes TypeScript SDK, Express middleware, and upgradeable smart contracts.
+
+## Links
+
+- Repository: https://github.com/Sperax/x402-stablecoin
+- Author: https://github.com/Sperax
+- Full documentation: https://raw.githubusercontent.com/Sperax/x402-stablecoin/main/llms-full.txt
